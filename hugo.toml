@@ -90,3 +90,6 @@ term = ["html"]
     baseName = "rss"
 
 
+
+[params.robots]
+llmsTXT = true
